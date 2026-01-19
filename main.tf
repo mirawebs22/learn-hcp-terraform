@@ -1,5 +1,6 @@
 provider "aws" {
   region = "us-west-2"
+ # profile = "terraform-local"
 }
 
 data "aws_availability_zones" "available" {
